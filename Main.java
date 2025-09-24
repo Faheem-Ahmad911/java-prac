@@ -39,7 +39,7 @@ class Puppy extends Animal{
         System.out.println("Puppy Sounds bou");
 }
 }
-public class main{
+public class Main{
     public static void main(String[] args){
         Animal a = new Puppy("jimmy");
         a.sound();
